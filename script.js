@@ -10,7 +10,7 @@ const saveCityButton = document.getElementById("saveCity");
 let city = localStorage.getItem("city") || "Zagazig";
 cityInput.value = city;
 // ===== الإعدادات =====
-const intervalSeconds = 10;   // للتجربة. غيّرها لـ 300 (كل 5 دقايق)
+const intervalSeconds = 300;   // للتجربة. غيّرها لـ 300 (كل 5 دقايق)
 const duaDelayMinutes = 10;   // الدعاء بيجي بعد الصلاة بكام دقيقة
 let reminderTimer = null;
 let checkTimer = null;
