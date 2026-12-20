@@ -24,7 +24,16 @@ li {
   font-size: 20px;
 }
 
-#reminder {
+input {
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: none;
+  text-align: center;
+}
+
+#reminder,
+#dua {
   color: #e6c35c;
   font-size: 22px;
   min-height: 30px;
